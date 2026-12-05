@@ -1,6 +1,6 @@
 # 陈碧滔 · cbtpro
 
-<img src="./assets/profile-banner.webp" align="right" width="34%" alt="白底黑线竖版电路图，17 个语言与文件类型图标在左侧纵向排列，走线汇入右上方的 cbtpro 芯片并向下延伸" />
+<img src="./assets/profile-banner.webp" align="right" width="34%" alt="由断续电路线条暗示人的侧面头部，17 个语言与文件类型图标融入脑部走线的抽象黑白配图" />
 
 > Go as far as you can see; when you get there, you’ll be able to see farther.
 
