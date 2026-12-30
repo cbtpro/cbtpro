@@ -1,6 +1,6 @@
 # 陈碧滔 · cbtpro
 
-<img src="./assets/profile-banner-assembly.svg" align="right" width="34%" alt="黑白电路走线与圆形端点图案" />
+<img src="./assets/profile-banner-snake.svg" align="right" width="34%" alt="黑白电路走线与圆形端点图案" />
 
 > Go as far as you can see; when you get there, you’ll be able to see farther.
 
